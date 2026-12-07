@@ -1,0 +1,5 @@
+2026.12.7
+- 初版发布：drama-pipeline 总控 + stage1-7 七阶段技能
+- 知识源：~/harness-workspace/knowledge/（单一事实源，指针式引用）
+- 与 ai-drama-creator 并列共存，不覆盖
+- r2 自包含版：知识库快照打入包根 knowledge/（93篇/17MB）；全部 SKILL.md 路径改相对引用+双源策略（本机优先外部最新库，快照兜底）
