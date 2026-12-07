@@ -54,7 +54,7 @@ description: 漫剧创作全流程总控：合规→剧本→角色→场景→�
 - **先读《知识体系/方法论总纲.md》建立全局框架**（全库 93 篇的内化提炼：知识地图/各线方法论/32条铁律/决策树），再按阶段路由查具体文档
 - 读取对应 `stageN-*/SKILL.md` 并在当前任务中执行（不自动建新会话/子代理/付费任务）
 - 生成引擎调用 `ai-drama-creator` 包的对应 ad- 技能：剧本引擎（ad-original-script-engine / ad-novel-to-screenplay）、资产（ad-asset-engine）、分镜宫格（ad-storyboard-grid）、Seedance（ad-seedance25-shot-prompts）、打戏（ad-combat-engine）、法术（ad-xuanhuan-engine）
-- **知识库双源策略**：本技能包自带完整知识库快照（包根 `knowledge/`，即 `../../knowledge/`，含 12 类 93 篇文档与方法论总纲），可脱离本机独立使用；若运行环境存在 `~/harness-workspace/knowledge/`（本机维护的最新版），优先读外部库
+- **知识库位置**：`~/.agents/skills/ai-drama-pipeline/knowledge/`（技能包自带，12 类 93 篇文档 + 方法论总纲，clone 即用）
 - 知识文档按各 stage SKILL.md 列出的路径读取（相对知识库根）
 
 ## 全程红线（任何阶段不得违反）——浓缩自全库 32 条铁律
