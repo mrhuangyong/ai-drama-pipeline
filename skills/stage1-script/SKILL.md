@@ -18,6 +18,7 @@ description: 漫剧全流程阶段1：合规审查与剧本创作（原创/改�
 - `~/.agents/skills/ai-drama-pipeline/knowledge/合规政策/微短剧8大举措专项治理-2026-12-01.md`
 - `~/.agents/skills/ai-drama-pipeline/knowledge/合规政策/《编剧甘蔗》短剧新规题材选择_文字版.md`（扶持/倾斜/限流三层清单）
 - `~/.agents/skills/ai-drama-pipeline/knowledge/合规政策/《曹老板备忘录》Day240我们真的需要那么多短剧吗_文字版.md`（行业趋势：备案必审、人工审核预判）
+- `~/.agents/skills/ai-drama-pipeline/knowledge/合规政策/《小w漫剧定制》漫剧题材选错辛苦也会白做_文字版.md`——定制方实操题材指南：五大赛道（乡村/传统文化/职场成长/玄幻修仙/正向科普）+谨慎边界（五坑=不禁止但控制占比；强复仇避免以暴制暴）；核心原则「冲突可以有，价值落点必须正向」
 
 产出：题材定位声明（走扶持清单哪一类、避开哪些限流项）。
 
